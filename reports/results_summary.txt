@@ -1,0 +1,16 @@
+Fall Detection Model Results
+============================================================
+Generated: 2025-12-01 15:57:26
+
+Random Forest:
+  Accuracy:  0.9506
+  Precision: 0.9514
+  Recall:    0.9506
+  F1-Score:  0.9494
+
+SVM:
+  Accuracy:  0.8584
+  Precision: 0.8583
+  Recall:    0.8584
+  F1-Score:  0.8468
+
